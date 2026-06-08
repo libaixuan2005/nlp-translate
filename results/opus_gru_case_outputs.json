@@ -1,0 +1,26 @@
+[
+  {
+    "source": "今天天气很好，我们去公园散步吧。",
+    "hypothesis": "today' s day, we' ll go to go."
+  },
+  {
+    "source": "虽然他很努力，但是结果并不理想。",
+    "hypothesis": "although efforts, efforts, but, but not be not.."
+  },
+  {
+    "source": "这句话非常非常非常长，因为它包含了许多修饰成分，并且还有转折，所以模型可能会出错。",
+    "hypothesis": "this dialogue very very very very very very much, many many, and many,, could be a, so could be could be so that could be could be could be could be could be so.."
+  },
+  {
+    "source": "他说他没有不喜欢这个计划。",
+    "hypothesis": "he he didn' t not like to plan."
+  },
+  {
+    "source": "画蛇添足并不是一个好主意。",
+    "hypothesis": "the' s not a good idea."
+  },
+  {
+    "source": "小王告诉小李他明天会迟到。",
+    "hypothesis": "small small island he he he the tomorrow."
+  }
+]

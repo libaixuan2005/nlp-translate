@@ -1,0 +1,30 @@
+[
+  {
+    "source": "你好。",
+    "hypothesis": "How do you do?"
+  },
+  {
+    "source": "我不知道答案。",
+    "hypothesis": "I don't know the answer."
+  },
+  {
+    "source": "虽然他很努力，但是结果并不理想。",
+    "hypothesis": "He tried hard, but the result wasn't ideal."
+  },
+  {
+    "source": "这句话非常非常非常长，因为它包含了许多修饰成分，并且还有转折，所以模型可能会出错。",
+    "hypothesis": "The phrase is very, very, very long, because it contains a lot of modifiers and turns, so the model may be wrong."
+  },
+  {
+    "source": "他说他没有不喜欢这个计划。",
+    "hypothesis": "He said he didn't like the plan."
+  },
+  {
+    "source": "画蛇添足并不是一个好主意。",
+    "hypothesis": "It's not a good idea to paint a snake."
+  },
+  {
+    "source": "小王告诉小李他明天会迟到。",
+    "hypothesis": "Wang told Li that he would be late tomorrow."
+  }
+]

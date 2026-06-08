@@ -1,0 +1,32 @@
+{
+  "source": "虽然他很努力，但是结果并不理想。",
+  "translation": "He tried hard, but the result wasn't ideal.",
+  "src_tokens": [
+    "▁虽然",
+    "他",
+    "很",
+    "努力",
+    ",",
+    "但是",
+    "结果",
+    "并不",
+    "理想",
+    "。",
+    "</s>"
+  ],
+  "tgt_tokens": [
+    "▁He",
+    "▁tried",
+    "▁hard",
+    ",",
+    "▁but",
+    "▁the",
+    "▁result",
+    "▁wasn",
+    "'",
+    "t",
+    "▁ideal",
+    ".",
+    "</s>"
+  ]
+}
